@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "amazon-cognito-identity-js": "^6.3.16",
+    "amazon-cognito-identity-js": "^6.3.18",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "recharts": "^2.5.0"
