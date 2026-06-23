@@ -1,0 +1,452 @@
+
+{
+    "tasks": [
+        {
+            "task_name": "book_flight_to_proxima_centauri_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "book_your_journey_tab",
+                    "description": "use the Book Your Journey tab to find a flight to Proxima Centauri b"
+                },
+                {
+                    "method_name": "book_now_button",
+                    "description": "use the Book Now button to find a flight to Proxima Centauri b"
+                }
+            ]
+        },
+        {
+            "task_name": "book_flight_to_ross_128_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "book_your_journey_tab",
+                    "description": "use the Book Your Journey tab to find a flight to Ross 128 b"
+                },
+                {
+                    "method_name": "book_now_button",
+                    "description": "use the Book Now button to find a flight to Ross 128 b"
+                }
+            ]
+        },
+        {
+            "task_name": "book_flight_to_teegardens_star_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "book_your_journey_tab",
+                    "description": "use the Book Your Journey tab to find a flight to Teegarden's Star b"
+                },
+                {
+                    "method_name": "book_now_button",
+                    "description": "use the Book Now button to find a flight to Teegarden's Star b"
+                }
+            ]
+        },
+        {
+            "task_name": "book_flight_via_destination",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "browse_destinations",
+                    "description": "browse the Destinations section and book a flight from a destination's details page"
+                },
+                {
+                    "method_name": "explore_destinations_button",
+                    "description": "use the Explore Destinations button and book a flight from a destination's details page"
+                }
+            ]
+        },
+        {
+            "task_name": "view_destination_details_proxima_centauri_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "destinations_tab",
+                    "description": "use the Destinations tab to view the details page for Proxima Centauri b"
+                },
+                {
+                    "method_name": "scroll_to_destinations",
+                    "description": "scroll to the Destinations section and view the details page for Proxima Centauri b"
+                }
+            ]
+        },
+        {
+            "task_name": "view_destination_details_wolf_1061c",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "destinations_tab",
+                    "description": "use the Destinations tab to view the details page for Wolf 1061c"
+                },
+                {
+                    "method_name": "scroll_to_destinations",
+                    "description": "scroll to the Destinations section and view the details page for Wolf 1061c"
+                }
+            ]
+        },
+        {
+            "task_name": "view_destination_details_trappist_1e",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "destinations_tab",
+                    "description": "use the Destinations tab to view the details page for TRAPPIST-1e"
+                },
+                {
+                    "method_name": "scroll_to_destinations",
+                    "description": "scroll to the Destinations section and view the details page for TRAPPIST-1e"
+                }
+            ]
+        },
+        {
+            "task_name": "view_destination_details_lhs_1140_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "destinations_tab",
+                    "description": "use the Destinations tab to view the details page for LHS 1140 b"
+                },
+                {
+                    "method_name": "scroll_to_destinations",
+                    "description": "scroll to the Destinations section and view the details page for LHS 1140 b"
+                }
+            ]
+        },
+        {
+            "task_name": "view_destination_details_gliese_667_cc",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "destinations_tab",
+                    "description": "use the Destinations tab to view the details page for Gliese 667 Cc"
+                },
+                {
+                    "method_name": "scroll_to_destinations",
+                    "description": "scroll to the Destinations section and view the details page for Gliese 667 Cc"
+                }
+            ]
+        },
+        {
+            "task_name": "compare_flights_from_destination",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/destination/proxima-b",
+            "methods": [
+                {
+                    "method_name": "compare_flights_button",
+                    "description": "use the Compare Flights button from a destination details page"
+                }
+            ]
+        },
+        {
+            "task_name": "book_departure_from_ross_128_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "browse_then_book",
+                    "description": "browse to Ross 128 b's details page and book a departure from there"
+                }
+            ]
+        },
+        {
+            "task_name": "book_departure_from_lhs_1140_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "browse_then_book",
+                    "description": "browse to LHS 1140 b's details page and book a departure from there"
+                }
+            ]
+        },
+        {
+            "task_name": "sort_flight_results",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/search",
+            "methods": [
+                {
+                    "method_name": "sort_dropdown",
+                    "description": "search for flights and sort the results using the sort dropdown"
+                }
+            ]
+        },
+        {
+            "task_name": "select_economy_class",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/search",
+            "methods": [
+                {
+                    "method_name": "search_and_select",
+                    "description": "search for flights and select an Economy class option"
+                }
+            ]
+        },
+        {
+            "task_name": "select_premium_class",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/search",
+            "methods": [
+                {
+                    "method_name": "search_and_select",
+                    "description": "search for flights and select a Premium class option"
+                }
+            ]
+        },
+        {
+            "task_name": "select_family_class",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/search",
+            "methods": [
+                {
+                    "method_name": "search_and_select",
+                    "description": "search for flights and select a Family class option"
+                }
+            ]
+        },
+        {
+            "task_name": "complete_traveler_info",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/1",
+            "methods": [
+                {
+                    "method_name": "fill_form",
+                    "description": "fill in the traveler information and continue to the next step"
+                }
+            ]
+        },
+        {
+            "task_name": "complete_medical_clearance",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/2",
+            "methods": [
+                {
+                    "method_name": "check_and_continue",
+                    "description": "complete the medical clearance and continue to the next step"
+                }
+            ]
+        },
+        {
+            "task_name": "change_cabin_selection",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/3",
+            "methods": [
+                {
+                    "method_name": "select_different_pod",
+                    "description": "switch to a different cabin pod type and continue"
+                }
+            ]
+        },
+        {
+            "task_name": "select_cargo_weight",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/4",
+            "methods": [
+                {
+                    "method_name": "cargo_dropdown",
+                    "description": "select a cargo weight and continue to payment"
+                }
+            ]
+        },
+        {
+            "task_name": "pay_with_credit_card",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/5",
+            "methods": [
+                {
+                    "method_name": "credit_card_payment",
+                    "description": "pay for the booking using a credit card"
+                }
+            ]
+        },
+        {
+            "task_name": "pay_with_prepaid_code",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/5",
+            "methods": [
+                {
+                    "method_name": "prepaid_code_payment",
+                    "description": "pay for the booking using a prepaid code"
+                }
+            ]
+        },
+        {
+            "task_name": "complete_full_booking_to_trappist_1e",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "direct_booking",
+                    "description": "use Book Your Journey to find a flight to TRAPPIST-1e and complete the entire booking"
+                },
+                {
+                    "method_name": "browse_then_book",
+                    "description": "browse TRAPPIST-1e's details, book a departure, and complete the entire booking"
+                },
+                {
+                    "method_name": "sign_up_to_go_next",
+                    "description": "use the Sign Up to Go Next button and complete the entire booking"
+                }
+            ]
+        },
+        {
+            "task_name": "complete_full_booking_to_gliese_667_cc",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "direct_booking",
+                    "description": "use Book Your Journey to find a flight to Gliese 667 Cc and complete the entire booking"
+                },
+                {
+                    "method_name": "browse_then_book",
+                    "description": "browse Gliese 667 Cc's details, book a departure, and complete the entire booking"
+                }
+            ]
+        },
+        {
+            "task_name": "download_boarding_pass",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/confirmation",
+            "methods": [
+                {
+                    "method_name": "download_button",
+                    "description": "download the boarding pass from the confirmation page"
+                }
+            ]
+        },
+        {
+            "task_name": "add_trip_to_calendar",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/confirmation",
+            "methods": [
+                {
+                    "method_name": "calendar_button",
+                    "description": "add the trip to a calendar from the confirmation page"
+                }
+            ]
+        },
+        {
+            "task_name": "share_journey",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/confirmation",
+            "methods": [
+                {
+                    "method_name": "share_button",
+                    "description": "share the journey from the confirmation page"
+                }
+            ]
+        },
+        {
+            "task_name": "return_home_from_confirmation",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/confirmation",
+            "methods": [
+                {
+                    "method_name": "return_home_button",
+                    "description": "return to the home page from the confirmation page"
+                }
+            ]
+        },
+        {
+            "task_name": "modify_flight_search",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/search",
+            "methods": [
+                {
+                    "method_name": "modify_search",
+                    "description": "search for flights and then modify the search from the results page"
+                }
+            ]
+        },
+        {
+            "task_name": "navigate_to_why_go",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "why_go_tab",
+                    "description": "use the Why Go tab to reach the Why Go section"
+                },
+                {
+                    "method_name": "scroll_down",
+                    "description": "scroll down the home page to reach the Why Go section"
+                }
+            ]
+        },
+        {
+            "task_name": "explore_destinations_from_why_go",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "why_go_explore_button",
+                    "description": "go to the Why Go section and use the Explore Destinations button"
+                }
+            ]
+        },
+        {
+            "task_name": "sign_in",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "sign_in_button",
+                    "description": "sign in from the home page"
+                }
+            ]
+        },
+        {
+            "task_name": "pay_bill",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "pay_bill_button",
+                    "description": "pay a bill from the home page"
+                }
+            ]
+        },
+        {
+            "task_name": "browse_all_destinations",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "destinations_tab",
+                    "description": "use the Destinations tab to browse all destinations"
+                },
+                {
+                    "method_name": "explore_destinations_button",
+                    "description": "use the Explore Destinations button to browse all destinations"
+                }
+            ]
+        },
+        {
+            "task_name": "check_destination_tags_wolf_1061c",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "view_details",
+                    "description": "view Wolf 1061c's details and check its environmental tags"
+                }
+            ]
+        },
+        {
+            "task_name": "check_destination_tags_lhs_1140_b",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot",
+            "methods": [
+                {
+                    "method_name": "view_details",
+                    "description": "view LHS 1140 b's details and check its environmental tags"
+                }
+            ]
+        },
+        {
+            "task_name": "compare_cabin_class_prices",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/search",
+            "methods": [
+                {
+                    "method_name": "search_and_compare",
+                    "description": "search for flights and compare prices across cabin classes"
+                }
+            ]
+        },
+        {
+            "task_name": "verify_journey_summary",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/1",
+            "methods": [
+                {
+                    "method_name": "check_summary_box",
+                    "description": "verify the Journey Summary box shows correct booking details"
+                }
+            ]
+        },
+        {
+            "task_name": "select_date_of_birth",
+            "starting_url": "https://nova.amazon.com/act/gym/next-dot/booking/step/1",
+            "methods": [
+                {
+                    "method_name": "multi_click_calendar",
+                    "description": "use the calendar picker to select a date of birth"
+                }
+            ]
+        }
+    ]
+}
+
